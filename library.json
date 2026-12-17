@@ -1,0 +1,17 @@
+{
+    "name": "Yfrobot-SPA06-Library",
+    "version": "1.0.0",
+    "keywords": "yfrobot, SPA06-003, SPA06, barometer, pressure, temperature, altitude, i2c",
+    "description": "Arduino library for the Goertek SPA06-003 barometric pressure and temperature sensor (I2C).",
+    "repository":
+    {
+        "type": "git",
+        "url": "https://github.com/YFROBOT-TM/Yfrobot-SPA06-Library.git"
+    },
+    "frameworks": "arduino",
+    "platforms": [
+      "atmelavr",
+      "atmelsam",
+      "espressif32"
+    ]
+}
